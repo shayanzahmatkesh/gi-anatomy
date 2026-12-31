@@ -6,8 +6,7 @@
    - js/font-scale.js only sets --font-scale / --user-font-scale (80–160%,
      5% steps, persisted) + data-font-scale-value. It never sets an inline
      root font-size, so the responsive baselines below stay in charge.
-   - html font-size = baseline × --font-scale (16px desktop, 14px ≤768px,
-     13.5px ≤480px — the baselines style.css already designed). Every rem
+   - html font-size = baseline × --font-scale (16px desktop, 16.5px mobile like Bacteriology — the baselines style.css already designed). Every rem
      component (headings, tables, captions, quiz, TOC, cards, buttons)
      scales exactly once via the root; body is plain rem in style.css /
      flashcards, so body text scales once too (previously root × body
@@ -23,10 +22,10 @@
 
 html { font-size: calc(16px * var(--font-scale, 1)); }
 @media (max-width: 768px) {
-  html { font-size: calc(14px * var(--font-scale, 1)); }
+  html { font-size: calc(16.5px * var(--font-scale, 1)) !important; }
 }
 @media (max-width: 480px) {
-  html { font-size: calc(13.5px * var(--font-scale, 1)); }
+  html { font-size: calc(16.5px * var(--font-scale, 1)) !important; }
 }
 
 /* --- clamp() headings scale proportionally (desktop) --- */
@@ -83,3 +82,23 @@ html, body { overflow-x: clip; }
   html { font-size: 16px !important; }
   .font-scale-control, .font-scale-ctrl { display: none !important; }
 }
+
+/* v13 mobile readability (Bacteriology parity) */
+@media (max-width: 768px) {
+  body { font-size: 1rem; }
+  .blk-paragraph, .blk-list, .blk-callout-body, .quiz-q-fa, .quiz-opt-fa, .summary-bullets { font-size: 1.06rem; line-height: 1.95; }
+  .atlas-table { font-size: 0.95rem; }
+  .toc-link, .toc-sublink { font-size: 0.92rem; }
+  .quiz-opt-btn, .pmod-btn, .cat-pill, .credit-pill { min-height: 44px; }
+}
+
+/* v13 a11y */
+:root{--text-muted:#6b4f35}
+:focus-visible{outline:2px solid #92400e;outline-offset:2px}
+
+/* v13 header compact */
+@media (max-width:768px){.header-actions .seg-btn{min-height:34px}.action-pill-btn{min-height:34px;min-width:40px}html{scroll-padding-top:132px}#globalSearchInput{font-size:16px;min-height:40px}.quiz-opt-en,.quiz-opt-btn{font-size:1rem}.atlas-table{font-size:.85rem}}
+#imageLightbox .lightbox-tools .lightbox-fit-btn{width:auto;min-width:52px}
+.lightbox-tools .icon-btn,.lightbox-nav-btn{min-height:40px}
+.blk-paragraph,.blk-list{font-size:1.02rem}
+@media (max-width:768px){.blk-paragraph,.blk-list{font-size:1.06rem}}

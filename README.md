@@ -2,8 +2,8 @@
 
 پورتال آموزشی دوزبانهٔ علوم تشریح گوارش — گروه علوم تشریح، دانشگاه علوم پزشکی سمنان
 مدرس: دکتر مهسا یعقوبی‌نژاد (Dr. Mahsa Yaghoubinejad)
-نویسندگان: شایان زحمت‌کش، ابوالفضل جعفری، کیانا غلامعلی‌زاده، شهرزاد شریفی‌نژاد، امیررضا عبدالمحمدی
-Authors: Shayan Zahmatkesh, Abolfazl Jafari, Kiana Gholamalizadeh, Shahrzad Sharifinejad, Amirreza Abdolmohammadi
+نویسندگان: شایان زحمت‌کش، ابوالفضل جعفری، کیانا غلامعلی‌زاده، مهلا معتمدی، شهرزاد شریفی‌نژاد، امیررضا عبدالمحمدی
+Authors: Shayan Zahmatkesh, Abolfazl Jafari, Kiana Gholamalizadeh, Mahla Motamedi, Shahrzad Sharifinejad, Amirreza Abdolmohammadi
 
 ۸ مبحث، ۶۸ بخش، ۳۹۹ شکل، ۳۷۲ سؤال (۱۹۱ علوم پایه + ۱۲۱ تألیفی + ۶۰ نمونه سؤالات چوراسیا)، خلاصهٔ شب‌امتحانی، مایندمپ و ویدیوهای آموزشی.
 

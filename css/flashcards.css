@@ -230,3 +230,7 @@
 @media print { .fc-modal { display: none !important; } }
 
 .gi-mark{width:100%;height:100%;display:block;border-radius:inherit}
+
+/* v13 mobile answer not covered */
+.fc-shell{display:flex;flex-direction:column;max-height:96dvh}.fc-body,.fc-card-body{overflow-y:auto;min-height:0}.fc-controls{position:static;flex:0 0 auto}
+@media(max-width:680px){.fc-grade-row{grid-template-columns:repeat(4,minmax(0,1fr))}.fc-grade-btn{padding:.4rem .15rem;font-size:.78rem}}

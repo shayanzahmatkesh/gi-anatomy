@@ -1720,7 +1720,7 @@
     setTimeout(() => {
       if (targetId) {
         const el = document.getElementById(targetId);
-        if (el) el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        if (el) { el.scrollIntoView({ behavior: 'auto', block: 'start' }); [350,900,1800,3000].forEach(d=>setTimeout(()=>{if(document.getElementById(targetId)===el)el.scrollIntoView({behavior:'auto',block:'start'})},d)); }
       } else {
         window.scrollTo({ top: 0, behavior: 'smooth' });
       }
@@ -2567,10 +2567,9 @@
       node.parentNode.replaceChild(frag, node);
     });
     state.searchMatches = $$('mark.search-match', root);
-    if (state.searchMatches.length) {
-      $('#searchControls').classList.remove('hidden');
-      jumpSearchMatch(0);
-    }
+    $('#searchControls').classList.remove('hidden');
+    if (state.searchMatches.length) jumpSearchMatch(0);
+    else $('#searchMatchCount').textContent = '0/0';
   }
 
   function jumpSearchMatch(idx) {
@@ -4004,7 +4003,7 @@
         if (state.activeModId === st.modId) {
           if (st.targetId) {
             const el = document.getElementById(st.targetId);
-            if (el) el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+            if (el) { el.scrollIntoView({ behavior: 'auto', block: 'start' }); [350,900,1800,3000].forEach(d=>setTimeout(()=>{if(document.getElementById(targetId)===el)el.scrollIntoView({behavior:'auto',block:'start'})},d)); }
           } else {
             window.scrollTo({ top: 0, behavior: 'smooth' });
           }
@@ -4025,7 +4024,7 @@
       if (route.view === 'module' && route.modId) {
         if (state.activeModId === route.modId) {
           const el = route.targetId ? document.getElementById(route.targetId) : null;
-          if (el) el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+          if (el) { el.scrollIntoView({ behavior: 'auto', block: 'start' }); [350,900,1800,3000].forEach(d=>setTimeout(()=>{if(document.getElementById(targetId)===el)el.scrollIntoView({behavior:'auto',block:'start'})},d)); }
           else window.scrollTo({ top: 0, behavior: 'smooth' });
         } else {
           openModule(route.modId, route.targetId, { fromPopstate: true });
