@@ -676,7 +676,7 @@ html[data-lang-mode="bilingual"] .lightbox-title .lang-en::before { content: " Â
 /* Quick Nav, Summary & Interactive Quiz */
 .quick-nav-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.75rem; margin-top: 1.15rem; }
 @media (min-width: 1120px) {
-  .quick-nav-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  .quick-nav-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 }
 .quick-nav-card.mindmap-card { border-color: rgba(29, 107, 96, 0.34); background: linear-gradient(135deg, var(--surface-card) 0%, var(--accent-warm-soft) 100%); }
 .quick-nav-card.mindmap-card:hover { border-color: var(--accent-warm); }
@@ -3168,4 +3168,13 @@ body{font-size:.96875rem} /* 15.5px at 100%; scales once via root font-size (css
 .tg-video-hint{font-size:.85rem;font-weight:700;color:var(--accent-primary,#92400e)}
 .tg-video-url{font-size:.78rem;opacity:.65}
 .tg-home-videos{max-width:1220px;margin:0 auto;padding:0 clamp(1rem,3vw,2.5rem) 2.5rem}
+
+/* Per-module print/PDF download (homepage card, module quick-nav, TOC sidebar) */
+.pmod-btn.pdf-btn{display:inline-flex;align-items:center;gap:.3rem;border-color:rgba(146,64,14,.42);color:var(--accent-primary);background:var(--accent-primary-soft);text-decoration:none}
+.pmod-btn.pdf-btn:hover{background:var(--accent-primary);color:#fff;border-color:var(--accent-primary)}
+.quick-nav-card.pdf-card{border-color:rgba(146,64,14,.36);background:linear-gradient(135deg,var(--surface-card) 0%,var(--accent-primary-soft) 100%)}
+.quick-nav-card.pdf-card:hover{border-color:var(--accent-primary)}
+.quick-nav-card.pdf-card .qnav-badge{background:var(--accent-primary);color:#fff}
+.toc-special-link.is-pdf{color:var(--accent-primary);background:var(--accent-primary-soft);border-inline-start-color:var(--accent-primary)}
+.toc-special-link.is-pdf:hover{background:var(--accent-primary);color:#fff}
 

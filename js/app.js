@@ -1535,6 +1535,14 @@
     $$('[data-theme-switch]').forEach(b => b.classList.toggle('active', b.dataset.themeSwitch === mode));
   }
 
+  // Per-module print-ready Persian PDF in exports/ (gi-anatomy-ch01.pdf … ch08.pdf,
+  // matching catalog order 1–8). Page counts are the built PDFs' A4 page totals.
+  const MODULE_PDF_PAGES = { 1: 41, 2: 44, 3: 37, 4: 40, 5: 39, 6: 29, 7: 39, 8: 34 };
+  function modulePdfHref(mod) {
+    const n = Number(mod && mod.order) || 0;
+    return n >= 1 && n <= 8 ? 'exports/gi-anatomy-ch' + String(n).padStart(2, '0') + '.pdf' : null;
+  }
+
   // ---------- Homepage Rendering ----------
   function renderHomepage() {
     const grid = $('#portalModulesGrid');
@@ -1596,6 +1604,10 @@
             <span class="lang-fa">🗺️ مایندمپ</span>
             <span class="lang-en">🗺️ Mindmap</span>
           </a>
+          ${modulePdfHref(mod) ? `<a href="${modulePdfHref(mod)}" download class="pmod-btn pdf-btn" title="دانلود PDF مبحث ${idx + 1} برای چاپ / Download module ${idx + 1} PDF for printing">
+            <span class="lang-fa">🖨️ چاپ / PDF (${MODULE_PDF_PAGES[mod.order]} صفحه)</span>
+            <span class="lang-en">🖨️ Print / PDF (${MODULE_PDF_PAGES[mod.order]} pp.)</span>
+          </a>` : ''}
         </div>
       `;
       grid.appendChild(card);
@@ -1742,6 +1754,18 @@
     if (mmCard && mod && mod.id) {
       mmCard.setAttribute('href', 'mindmap.html?mod=' + encodeURIComponent(mod.id));
     }
+    const pdfCard = $('#qnavPdfCard');
+    const pdfHref = modulePdfHref(mod);
+    if (pdfCard) {
+      if (pdfHref) {
+        pdfCard.setAttribute('href', pdfHref);
+        pdfCard.removeAttribute('hidden');
+        const pages = MODULE_PDF_PAGES[mod.order];
+        $('#qnavPdfBadge').innerHTML = `<span class="lang-fa">${pages} صفحهٔ A4 ⬇</span><span class="lang-en">${pages} A4 pages ⬇</span>`;
+      } else {
+        pdfCard.setAttribute('hidden', '');
+      }
+    }
     // Neutral module footer: module title only (no instructor/author repeat;
     // credits live once, on the home page).
     $('#moduleFooterText').innerHTML = `
@@ -1805,6 +1829,16 @@
     mmLink.rel = 'noopener';
     mmLink.innerHTML = '<span>🗺️</span><span class="lang-fa">مایندمپ مبحث (تب جدید ↗)</span><span class="lang-en">Module Mindmap (New Tab ↗)</span>';
     list.appendChild(mmLink);
+
+    const pdfHref = modulePdfHref(mod);
+    if (pdfHref) {
+      const pdfLink = document.createElement('a');
+      pdfLink.className = 'toc-special-link is-pdf';
+      pdfLink.href = pdfHref;
+      pdfLink.setAttribute('download', '');
+      pdfLink.innerHTML = `<span>🖨️</span><span class="lang-fa">چاپ / PDF مبحث (${MODULE_PDF_PAGES[mod.order]} صفحه) ⬇</span><span class="lang-en">Print / Module PDF (${MODULE_PDF_PAGES[mod.order]} pp.) ⬇</span>`;
+      list.appendChild(pdfLink);
+    }
     fixBidi(list);
     afterRender(list);
   }
