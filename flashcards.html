@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl" data-lang-mode="fa">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>فلش‌کارت‌ها | پورتال علوم تشریح گوارش</title>
+<meta name="description" content="فلش‌کارت تعاملی هوشمند علوم تشریح گوارش با مرور فاصله‌دار SM-2: همهٔ سؤالات علوم پایه، نمونه سؤالات چوراسیا و تألیفی و کارت‌های خلاصهٔ شب‌امتحانی هر هشت مبحث، دوزبانه فارسی/انگلیسی">
+<link rel="icon" href="assets/gi-mark.svg">
+<link rel="stylesheet" href="css/flashcards.css">
+<link rel="stylesheet" href="css/font-scale.css">
+<script src="js/font-scale.js"></script>
+<style>
+@font-face{font-family:"Vazirmatn";src:url("assets/fonts/vazirmatn-400.woff") format("woff");font-weight:400;font-display:swap}
+@font-face{font-family:"Vazirmatn";src:url("assets/fonts/vazirmatn-700.woff") format("woff");font-weight:700;font-display:swap}
+@font-face{font-family:"Vazirmatn";src:url("assets/fonts/vazirmatn-800.woff") format("woff");font-weight:800 900;font-display:swap}
+*{box-sizing:border-box}
+body{margin:0;font-family:"Vazirmatn",Tahoma,sans-serif;background:radial-gradient(1000px 480px at 85% -10%,#f3e2c7,transparent),#faf6f0;color:#2b1d12;min-height:100vh;font-size:1rem}
+.wrap{max-width:860px;margin:0 auto;padding:18px 16px 56px}
+.top{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:10px;font-weight:800;color:#2b1d12;text-decoration:none}
+.brand .mark{width:42px;height:42px;border-radius:13px;background:linear-gradient(135deg,#d97706,#78350f);display:grid;place-items:center;font-size:1.3rem}
+.back{color:#92400e;font-weight:700;text-decoration:none;border:1px solid #e7d5bd;background:#fff;border-radius:999px;padding:.45rem 1rem}
+h1{text-align:center;margin:.7em 0 .2em}
+.sub{text-align:center;color:#8a6f57;margin:0 auto 18px;line-height:1.95;max-width:640px}
+.controls{display:flex;gap:8px;flex-wrap:wrap;justify-content:center}
+.btn{font:inherit;border:1px solid #e7d5bd;background:#fff;color:#2b1d12;border-radius:999px;padding:.55rem 1.2rem;cursor:pointer;font-weight:800}
+.btn.primary{background:#92400e;color:#fff;border-color:#92400e}
+.btn:hover{border-color:#92400e}
+</style>
+</head>
+<body data-fc-standalone="1">
+<div class="wrap">
+  <div class="top">
+    <a class="brand" href="index.html"><span class="mark"><img class="gi-mark" src="assets/gi-mark.svg" alt="" width="36" height="36"></span><span>پورتال علوم تشریح گوارش</span></a>
+    <a class="back" href="index.html">→ بازگشت به صفحهٔ اصلی</a>
+  </div>
+  <h1>🃏 فلش‌کارت تعاملی هوشمند</h1>
+  <p class="sub">مرور فاصله‌دار (SM-2) از همهٔ سؤالات و خلاصه‌های شب‌امتحانی هر هشت مبحث علوم تشریح گوارش؛
+  پیشرفت، نشان‌گذاری و نوبت مرور در مرورگر شما ذخیره می‌شود. روی کارت بزنید یا گزینه‌ای انتخاب کنید،
+  سپس میزان تسلط خود را با «دوباره / سخت / خوب / آسان» مشخص کنید. با دکمهٔ EN داخل استودیو، همهٔ کارت‌ها انگلیسی می‌شوند.</p>
+  <div class="controls">
+    <button class="btn primary" type="button" data-open-fc="all">🃏 شروع مرور فلش‌کارت‌ها</button>
+    <a class="back" href="games.html">🎲 اتاق بازی</a>
+    <span class="controls">
+      <button class="btn" data-font-scale="down" type="button" title="کوچک‌تر کردن قلم">A−</button>
+      <button class="btn" data-font-scale="reset" type="button"><span data-font-scale-label>۱۰۰٪</span></button>
+      <button class="btn" data-font-scale="up" type="button" title="بزرگ‌تر کردن قلم">A+</button>
+    </span>
+  </div>
+</div>
+<script src="js/modules/catalog.js"></script>
+<script src="js/flashcards.js"></script>
+<script>
+  // Standalone page: open the studio immediately (same system as the
+  // in-site modal; closing it returns to the portal home).
+  window.openFlashcards('all', 'all');
+</script>
+</body>
+</html>

@@ -1,0 +1,37 @@
+{
+  "name": "پورتال جامع علوم تشریح گوارش",
+  "short_name": "علوم تشریح گوارش",
+  "description": "هشت مبحث آموزشی دوزبانهٔ علوم تشریح گوارش با خلاصهٔ شب‌امتحانی، مایندمپ و بانک سؤالات تألیفی و علوم پایه",
+  "lang": "fa",
+  "dir": "rtl",
+  "theme_color": "#92400E",
+  "background_color": "#FFFDF8",
+  "department": "گروه علوم تشریح",
+  "university": "دانشگاه علوم پزشکی سمنان",
+  "instructor_fa": "دکتر مهسا یعقوبی‌نژاد",
+  "instructor_en": "Dr. Mahsa Yaghoubinejad",
+  "modules": 8,
+  "mindmap": true,
+  "authors_fa": [
+    "شایان زحمت‌کش",
+    "ابوالفضل جعفری",
+    "کیانا غلامعلی‌زاده",
+    "شهرزاد شریفی‌نژاد",
+    "امیررضا عبدالمحمدی"
+  ],
+  "authors_en": [
+    "Shayan Zahmatkesh",
+    "Abolfazl Jafari",
+    "Kiana Gholamalizadeh",
+    "Shahrzad Sharifinejad",
+    "Amirreza Abdolmohammadi"
+  ],
+  "icons": [
+    {
+      "src": "assets/gi-mark.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
