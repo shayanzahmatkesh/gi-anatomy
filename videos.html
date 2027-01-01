@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl" data-lang-mode="bilingual">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ویدیوهای آموزشی | علوم تشریح گوارش</title>
+<meta name="description" content="کتابخانهٔ ویدیوهای آموزشی علوم تشریح گوارش به تفکیک مباحث">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ctext y='48' font-size='46'%3E🩺%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="css/font-scale.css">
+<script src="js/font-scale.js"></script>
+<style>
+:root{--accent:#92400e;--accent-strong:#78350f;--bg:#fffdf8;--card:#ffffff;--ink:#0f2a2e;--muted:#52636a;--border:rgba(146,64,14,.2);}
+[data-theme="dark"]{--bg:#0d1417;--card:#141e22;--ink:#e8f1f3;--muted:#9cb0b8;--border:rgba(255,255,255,.12);}
+*{box-sizing:border-box}
+body{margin:0;font-family:"Vazirmatn",system-ui,-apple-system,Tahoma,sans-serif;background:var(--bg);color:var(--ink);line-height:1.7}
+.wrap{max-width:1180px;margin:0 auto;padding:18px 16px 56px}
+.topbar{position:sticky;top:0;z-index:20;display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;background:var(--card);border:1px solid var(--border);border-radius:16px;padding:10px 14px;box-shadow:0 8px 24px -14px rgba(0,0,0,.18);margin-bottom:18px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:inherit;font-weight:800}
+.brand .mark{width:40px;height:40px;border-radius:12px;background:linear-gradient(135deg,var(--accent),var(--accent-strong));color:#fff;display:grid;place-items:center;font-size:1.25rem}
+.nav-pills{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.pill{font:inherit;font-size:.86rem;font-weight:700;padding:.42rem .85rem;border-radius:999px;border:1px solid var(--border);background:var(--card);color:var(--ink);text-decoration:none;cursor:pointer;transition:.15s}
+.pill:hover,.pill.active{background:var(--accent);color:#fff;border-color:var(--accent)}
+.hero{background:var(--card);border:1px solid var(--border);border-radius:20px;padding:22px 20px;margin-bottom:18px;text-align:center}
+.hero h1{margin:0 0 8px;font-size:1.6rem}
+.hero p{margin:0 auto 14px;max-width:680px;color:var(--muted)}
+.search-row{display:flex;gap:8px;max-width:520px;margin:0 auto}
+.search-row input{flex:1;font:inherit;padding:.58rem .95rem;border-radius:999px;border:1px solid var(--border);background:var(--bg);color:var(--ink)}
+.filters{display:flex;flex-wrap:wrap;gap:6px;justify-content:center;margin:14px 0 22px}
+.group{margin-bottom:28px}
+.group-head{display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:8px;border-bottom:2px solid var(--border);padding-bottom:8px;margin-bottom:14px}
+.group-head h2{margin:0;font-size:1.18rem;color:var(--accent)}
+.group-head small{color:var(--muted)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(285px,1fr));gap:14px}
+.vcard{background:var(--card);border:1px solid var(--border);border-radius:16px;overflow:hidden;display:flex;flex-direction:column;box-shadow:0 4px 16px -10px rgba(0,0,0,.14);transition:transform .16s,border-color .16s}
+.vcard:hover{transform:translateY(-2px);border-color:var(--accent)}
+.thumb-wrap{position:relative;aspect-ratio:16/9;background:#0f172a;cursor:pointer;overflow:hidden}
+.thumb-wrap img{width:100%;height:100%;object-fit:cover;display:block}
+.play-badge{position:absolute;inset:0;display:grid;place-items:center;background:rgba(0,0,0,.22);transition:background .15s}
+.thumb-wrap:hover .play-badge{background:rgba(0,0,0,.38)}
+.play-badge span{width:54px;height:54px;border-radius:50%;background:var(--accent);color:#fff;display:grid;place-items:center;font-size:1.3rem;box-shadow:0 6px 18px rgba(0,0,0,.35)}
+.tg-banner{aspect-ratio:16/9;background:linear-gradient(135deg,#0088cc,#0369a1);color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;padding:14px;text-align:center;text-decoration:none}
+.tg-banner .tg-ico{font-size:2rem}
+.vbody{padding:12px 14px;display:flex;flex-direction:column;gap:6px;flex:1}
+.vtitle{font-weight:800;font-size:.98rem;line-height:1.5}
+.vtitle-en{font-size:.82rem;color:var(--muted);direction:ltr;text-align:left}
+.vdesc{font-size:.84rem;color:var(--muted);line-height:1.65;flex:1}
+.vfoot{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-top:6px;padding-top:8px;border-top:1px solid var(--border);font-size:.82rem}
+.vlink{color:var(--accent);font-weight:700;text-decoration:none}
+.vlink:hover{text-decoration:underline}
+.modal{position:fixed;inset:0;z-index:100;background:rgba(0,0,0,.78);display:none;align-items:center;justify-content:center;padding:16px}
+.modal.open{display:flex}
+.modal-box{width:min(920px,100%);background:var(--card);border-radius:16px;overflow:hidden;border:1px solid var(--border)}
+.modal-head{display:flex;justify-content:space-between;align-items:center;padding:10px 14px;gap:10px;border-bottom:1px solid var(--border)}
+.modal-frame{aspect-ratio:16/9;width:100%;background:#000}
+.modal-frame iframe{width:100%;height:100%;border:0}
+.site-bottom-footer{text-align:center;padding:1.3rem 1rem;margin-top:2rem;border-top:1px solid var(--border);font-size:.9rem;color:var(--muted);line-height:1.9}
+.site-bottom-footer a{color:var(--accent);font-weight:700;text-decoration:none}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="topbar">
+    <a class="brand" href="index.html">
+      <span class="mark" aria-hidden="true">🩺</span>
+      <span>علوم تشریح گوارش • ویدیوها</span>
+    </a>
+    <nav class="nav-pills" aria-label="ناوبری">
+      <a class="pill" href="index.html">🏠 صفحهٔ اصلی</a>
+      <a class="pill" href="flashcards.html">🃏 فلش‌کارت</a>
+      <a class="pill" href="mindmap.html">🧠 نقشهٔ ذهنی</a>
+      <a class="pill" href="games.html">🎲 اتاق بازی</a>
+      <button class="pill" type="button" data-font-scale="down">A−</button>
+      <button class="pill" type="button" data-font-scale="reset"><span data-font-scale-label>۱۰۰٪</span></button>
+      <button class="pill" type="button" data-font-scale="up">A+</button>
+      <button class="pill" type="button" id="themeBtn" title="تغییر تم">☾</button>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h1>🎬 ویدیوهای آموزشی علوم تشریح گوارش</h1>
+    <p>مجموعهٔ 32 ویدیوی منتخب آموزشی به تفکیک مباحث؛ با کلیک روی هر ویدیو می‌توانید مستقیم داخل صفحه یا در یوتیوب/تلگرام تماشا کنید.</p>
+    <div class="search-row">
+      <input type="search" id="searchInput" placeholder="جستجو در عنوان یا مبحث ویدیوها… / Search videos…">
+    </div>
+  </section>
+
+  <div class="filters" id="filterBar"></div>
+  <main id="videoRoot"></main>
+
+  <footer class="site-bottom-footer">
+    <div>نویسندگان: شایان زحمت‌کش و همکاران</div>
+    <div><a href="https://t.me/semums_med59jozve" target="_blank" rel="noopener noreferrer">کانال تلگرام: <span dir="ltr">@semums_med59jozve</span></a></div>
+    <div>گروه علوم تشریح، دانشگاه علوم پزشکی سمنان • SEMUMS</div>
+  </footer>
+</div>
+
+<div class="modal" id="playerModal" role="dialog" aria-modal="true">
+  <div class="modal-box">
+    <div class="modal-head">
+      <strong id="modalTitle"></strong>
+      <div style="display:flex;gap:8px;align-items:center">
+        <a id="modalYtLink" class="pill" href="#" target="_blank" rel="noopener noreferrer">باز کردن در یوتیوب ↗</a>
+        <button class="pill" type="button" id="modalClose">✕ بستن</button>
+      </div>
+    </div>
+    <div class="modal-frame" id="modalFrame"></div>
+  </div>
+</div>
+
+<script>
+const VIDEO_GROUPS = [{"id": "mod1", "num": 1, "titleFa": "مبحث 1: حفرهٔ دهانی، حلق و مری", "titleEn": "Oral Cavity, Pharynx and Oesophagus", "videos": [{"id": "AeL8HA_TjKo", "titleFa": "گوارش | بلع (دگلوتیشن)", "titleEn": "Gastrointestinal | Deglutition (Swallowing)", "descFa": "مراحل دهانی، حلقی و مروی بلع و نقش کام نرم، زبان و اپی‌گلوت", "author": "Ninja Nerd", "url": "https://www.youtube.com/watch?v=AeL8HA_TjKo", "type": "youtube"}, {"id": "3tasuHt6jKg", "titleFa": "گوارش | ترشح بزاق: غدد پاروتید، ساب‌مندیبولار و ساب‌لینگوال", "titleEn": "Gastrointestinal | Salivation: Parotid, Submandibular, & Sublingual Glands", "descFa": "جایگاه، مجاری و عصب‌دهی سه غدهٔ بزاقی بزرگ", "author": "Ninja Nerd", "url": "https://www.youtube.com/watch?v=3tasuHt6jKg", "type": "youtube"}, {"id": "DXPwCphPsmU", "titleFa": "گوارش | حرکات مری و معده", "titleEn": "Gastrointestinal | GI Motility of the Oesophagus & Stomach", "descFa": "پریستالتیسم مری و اسفنکترهای فوقانی و تحتانی آن", "author": "Ninja Nerd", "url": "https://www.youtube.com/watch?v=DXPwCphPsmU", "type": "youtube"}, {"id": "", "titleFa": "ویدیوی حفرهٔ دهان", "titleEn": "Oral Cavity Video", "descFa": "ویدیوی کلاس در کانال تلگرام", "author": "@semums_med59jozve", "url": "https://t.me/semums_med59jozve/880", "type": "telegram"}, {"id": "", "titleFa": "ویدیوی حلق و حنجره", "titleEn": "Pharynx and Larynx Video", "descFa": "ویدیوی کلاس در کانال تلگرام", "author": "@semums_med59jozve", "url": "https://t.me/semums_med59jozve/881", "type": "telegram"}]}, {"id": "mod2", "num": 2, "titleFa": "مبحث 2: جدار شکم و صفاق", "titleEn": "Abdominal Wall and Peritoneum", "videos": [{"id": "BE2wEeczeEo", "titleFa": "آناتومی جدار قدامی شکم و عضلات آن", "titleEn": "Anterior Abdominal wall Anatomy | 5 Min concept | abdominal muscles", "descFa": "مرور سریع عضلات جدار قدامی شکم و لایه‌های آن.", "author": "Motion pro Physiotherapy DrRupaliGurungPT", "url": "https://www.youtube.com/watch?v=BE2wEeczeEo", "type": "youtube"}, {"id": "JT8-dJyH0XI", "titleFa": "آناتومی ناحیهٔ اینگوینال به زبان ساده", "titleEn": "Anatomy of the inguinal region, simplified + Anki flashcards", "descFa": "توضیح سادهٔ کانال اینگوینال، حلقه‌ها و فتق‌ها همراه فلش‌کارت.", "author": "Human Anatomy Education", "url": "https://www.youtube.com/watch?v=JT8-dJyH0XI", "type": "youtube"}, {"id": "aBN15euQuXQ", "titleFa": "صفاق، اومنتوم‌های بزرگ و کوچک، مزانتری و حفرهٔ صفاقی", "titleEn": "Peritoneum (Parts, Lesser & Greater Omentum, Mesentery, Peritoneal Cavity)", "descFa": "مرور بخش‌های صفاق، اومنتوم‌ها، مزانتری و حفرهٔ صفاقی.", "author": "Taim Talks Med", "url": "https://www.youtube.com/watch?v=aBN15euQuXQ", "type": "youtube"}, {"id": "", "titleFa": "ویدیوی پریتونئوم (صفاق)", "titleEn": "Peritoneum Video", "descFa": "ویدیوی کلاس در کانال تلگرام", "author": "@semums_med59jozve", "url": "https://t.me/semums_med59jozve/882", "type": "telegram"}, {"id": "", "titleFa": "ویدیوی دیوارهٔ شکمی", "titleEn": "Abdominal Wall Video", "descFa": "ویدیوی کلاس در کانال تلگرام", "author": "@semums_med59jozve", "url": "https://t.me/semums_med59jozve/883", "type": "telegram"}, {"id": "", "titleFa": "ویدیوی ساختارهای خلف پریتونئوم (رتروپریتونئوم)", "titleEn": "Retroperitoneal Structures Video", "descFa": "ویدیوی کلاس در کانال تلگرام", "author": "@semums_med59jozve", "url": "https://t.me/semums_med59jozve/884", "type": "telegram"}]}, {"id": "mod3", "num": 3, "titleFa": "مبحث 3: معده", "titleEn": "Stomach", "videos": [{"id": "KR8yCSB-RXc", "titleFa": "مری و معده؛ آموزش سه‌بعدی آناتومی", "titleEn": "Introduction to the Digestive System Part 2 - Oesophagus and Stomach - 3D Anatomy Tutorial", "descFa": "نمای سه‌بعدی جایگاه و بخش‌های مری و معده و مجاورات آن‌ها.", "author": "AnatomyZone", "url": "https://www.youtube.com/watch?v=KR8yCSB-RXc", "type": "youtube"}, {"id": "hoVRH670BOc", "titleFa": "خون‌رسانی شریانی لولهٔ گوارش", "titleEn": "Blood Supply to the Gut (Introduction) - Part 1 (Arterial Supply)", "descFa": "مرور تنهٔ سلیاک و شاخه‌های آن و قوس‌های عروقی معده.", "author": "AnatomyZone", "url": "https://www.youtube.com/watch?v=hoVRH670BOc", "type": "youtube"}]}, {"id": "mod4", "num": 4, "titleFa": "مبحث 4: رودهٔ باریک و بزرگ", "titleEn": "Small and Large Intestine", "videos": [{"id": "j0XVr2Tla-c", "titleFa": "آناتومی رودهٔ باریک", "titleEn": "Small Intestine Anatomy (Parts, Topography, Structures, Layers)", "descFa": "بخش‌ها، جایگاه و لایه‌های دوازدهه، ژژنوم و ایلئوم.", "author": "Taim Talks Med", "url": "https://www.youtube.com/watch?v=j0XVr2Tla-c", "type": "youtube"}, {"id": "BPS6g0arS0w", "titleFa": "آناتومی رودهٔ بزرگ", "titleEn": "Large Intestine Anatomy (Parts, Topography, Layers)", "descFa": "بخش‌ها، جایگاه و لایه‌های کولون، رکتوم و کانال آنال.", "author": "Taim Talks Med", "url": "https://www.youtube.com/watch?v=BPS6g0arS0w", "type": "youtube"}, {"id": "hoVRH670BOc", "titleFa": "خون‌رسانی شریانی لولهٔ گوارش", "titleEn": "Blood Supply to the Gut (Introduction) - Part 1 (Arterial Supply)", "descFa": "قلمروهای سلیاک و مزانتریک فوقانی و تحتانی و پل‌های عروقی کولون.", "author": "AnatomyZone", "url": "https://www.youtube.com/watch?v=hoVRH670BOc", "type": "youtube"}]}, {"id": "mod5", "num": 5, "titleFa": "مبحث 5: کبد و مجاری صفراوی", "titleEn": "Liver and Biliary Tract", "videos": [{"id": "CqtQALXskDU", "titleFa": "گردش خون کبد و هیپرتانسیون پورت", "titleEn": "Liver Circulation and Portal Hypertension", "descFa": "مرور گردش خون دوگانهٔ کبد، ورید پورت و پیامدهای هیپرتانسیون پورت.", "author": "Ninja Nerd", "url": "https://www.youtube.com/watch?v=CqtQALXskDU", "type": "youtube"}, {"id": "9kvc2L6F9yk", "titleFa": "کیسهٔ صفرا: تعریف، عملکرد و موقعیت", "titleEn": "Gallbladder: Definition, Function and Location", "descFa": "آناتومی کیسهٔ صفرا، قسمت‌ها و مجاورات آن در سطح احشایی کبد.", "author": "Kenhub - Learn Human Anatomy", "url": "https://www.youtube.com/watch?v=9kvc2L6F9yk", "type": "youtube"}, {"id": "-L4i_2EHWQU", "titleFa": "ساخت صفرا و مسیر مجاری صفراوی", "titleEn": "Bile Synthesis and Biliary Pathway", "descFa": "ساخت صفرا و مسیر آن از کبد و کیسهٔ صفرا تا دئودنوم.", "author": "Ninja Nerd", "url": "https://www.youtube.com/watch?v=-L4i_2EHWQU", "type": "youtube"}, {"id": "", "titleFa": "ویدیوی مجاری صفراوی", "titleEn": "Biliary Tract Video", "descFa": "ویدیوی کلاس در کانال تلگرام", "author": "@semums_med59jozve", "url": "https://t.me/semums_med59jozve/885", "type": "telegram"}, {"id": "", "titleFa": "ویدیوی کبد", "titleEn": "Liver Video", "descFa": "ویدیوی کلاس در کانال تلگرام", "author": "@semums_med59jozve", "url": "https://t.me/semums_med59jozve/886", "type": "telegram"}]}, {"id": "mod6", "num": 6, "titleFa": "مبحث 6: پانکراس و طحال", "titleEn": "Pancreas and Spleen", "videos": [{"id": "k7fuKyv4hq0", "titleFa": "پانکراس: عملکرد و هورمون‌ها", "titleEn": "Pancreas: Functions and Hormones", "descFa": "مرور قسمت‌ها، مجاری و عملکرد برون‌ریز و درون‌ریز پانکراس.", "author": "Human Anatomy Explained", "url": "https://www.youtube.com/watch?v=k7fuKyv4hq0", "type": "youtube"}, {"id": "LJPPvNXArUw", "titleFa": "طحال: آناتومی و عملکرد", "titleEn": "Spleen: Anatomy and Function", "descFa": "موقعیت، سطوح، ناف و عروق طحال و نقش آن در پالایش خون.", "author": "Kenhub - Learn Human Anatomy", "url": "https://www.youtube.com/watch?v=LJPPvNXArUw", "type": "youtube"}, {"id": "WN7zSTkOWfg", "titleFa": "سرطان‌های پانکراس و مجاری صفراوی", "titleEn": "Pancreatic and Hepatobiliary Cancers", "descFa": "آناتومی بالینی سرطان سر پانکراس، یرقان انسدادی و نشانهٔ کوروازیه.", "author": "Ninja Nerd", "url": "https://www.youtube.com/watch?v=WN7zSTkOWfg", "type": "youtube"}]}, {"id": "mod7", "num": 7, "titleFa": "مبحث 7: بافت‌شناسی دستگاه گوارش", "titleEn": "Histology of the Digestive System", "videos": [{"id": "9CTyKLefn9E", "titleFa": "بافت‌شناسی کبد", "titleEn": "Gastrointestinal | Liver Histology", "descFa": "مرور تصویری لوبول کبدی، فضای پورت، سینوزوئید و سلول‌های کبدی.", "author": "Ninja Nerd", "url": "https://www.youtube.com/watch?v=9CTyKLefn9E", "type": "youtube"}, {"id": "1-m3z_d531E", "titleFa": "آناتومی دستگاه گوارش", "titleEn": "Digestive System Anatomy", "descFa": "مرور ساختار کلی لولهٔ گوارش و اندام‌های ضمیمه برای پیوند بافت‌شناسی با آناتومی.", "author": "Armando Hasudungan", "url": "https://www.youtube.com/watch?v=1-m3z_d531E", "type": "youtube"}, {"id": "DwKZohs0HGY", "titleFa": "دستگاه گوارش؛ آنچه استاد امتحان می‌گیرد", "titleEn": "The Digestive System - Everything Your Teacher Will Test You On!", "descFa": "مرور جامع دستگاه گوارش با بخش بافت‌شناسی لولهٔ گوارش.", "author": "Science with Susanna", "url": "https://www.youtube.com/watch?v=DwKZohs0HGY", "type": "youtube"}, {"id": "", "titleFa": "ویدیوی پری‌لب بافت‌شناسی", "titleEn": "Histology Pre-Lab Video", "descFa": "ویدیوی کلاس در کانال تلگرام", "author": "@semums_med59jozve", "url": "https://t.me/semums_med59jozve/887", "type": "telegram"}]}, {"id": "mod8", "num": 8, "titleFa": "مبحث 8: جنین‌شناسی دستگاه گوارش", "titleEn": "Embryology of the Digestive System", "videos": [{"id": "4it-uI9e_I8", "titleFa": "تکامل و جنین‌شناسی لولهٔ گوارش، بخش یکم", "titleEn": "Gastrointestinal | Development & Embryology of the GI Tract: Part 1", "descFa": "چین‌خوردگی جنین، سه بخش لولهٔ گوارش و تکامل پیش‌روده.", "author": "Ninja Nerd", "url": "https://www.youtube.com/watch?v=4it-uI9e_I8", "type": "youtube"}, {"id": "PAMaaKocIsk", "titleFa": "تکامل و جنین‌شناسی لولهٔ گوارش، بخش دوم", "titleEn": "Gastrointestinal | Development & Embryology of the GI Tract: Part 2", "descFa": "چرخش میان‌روده، پس‌روده و ناهنجاری‌های مادرزادی دستگاه گوارش.", "author": "Ninja Nerd", "url": "https://www.youtube.com/watch?v=PAMaaKocIsk", "type": "youtube"}, {"id": "1BlAplt6ydM", "titleFa": "اندودرم و مشتقات آن", "titleEn": "Embryology | Endoderm", "descFa": "منشأ اندودرمی لولهٔ گوارش و غدد ضمیمهٔ آن.", "author": "Ninja Nerd", "url": "https://www.youtube.com/watch?v=1BlAplt6ydM", "type": "youtube"}, {"id": "", "titleFa": "ویدیوی جنین‌شناسی دستگاه گوارش", "titleEn": "GI Embryology Video", "descFa": "ویدیوی کلاس در کانال تلگرام", "author": "@semums_med59jozve", "url": "https://t.me/semums_med59jozve/888", "type": "telegram"}]}];
+let activeGroup = 'all';
+let query = '';
+
+const themeBtn = document.getElementById('themeBtn');
+const savedTheme = localStorage.getItem('portal_theme') || '';
+if (savedTheme === 'dark') document.documentElement.setAttribute('data-theme', 'dark');
+themeBtn.onclick = () => {
+  const d = document.documentElement.getAttribute('data-theme') === 'dark';
+  document.documentElement.setAttribute('data-theme', d ? 'light' : 'dark');
+  localStorage.setItem('portal_theme', d ? 'light' : 'dark');
+};
+
+function esc(s) {
+  return String(s || '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+}
+
+function renderFilters() {
+  const bar = document.getElementById('filterBar');
+  const btns = [{ id: 'all', label: 'همهٔ مباحث (' + VIDEO_GROUPS.reduce((a, g) => a + g.videos.length, 0) + ')' }];
+  VIDEO_GROUPS.forEach(g => {
+    const shortLabel = g.num > 0 ? ('مبحث ' + g.num) : g.titleFa;
+    btns.push({ id: g.id, label: shortLabel + ' (' + g.videos.length + ')' });
+  });
+  bar.innerHTML = btns.map(b => '<button type="button" class="pill' + (activeGroup === b.id ? ' active' : '') + '" data-g="' + esc(b.id) + '">' + esc(b.label) + '</button>').join('');
+  bar.querySelectorAll('button').forEach(btn => {
+    btn.onclick = () => { activeGroup = btn.dataset.g; renderFilters(); renderVideos(); };
+  });
+}
+
+function openPlayer(id, title, url) {
+  document.getElementById('modalTitle').textContent = title;
+  document.getElementById('modalYtLink').href = url;
+  document.getElementById('modalFrame').innerHTML = '<iframe src="https://www.youtube-nocookie.com/embed/' + encodeURIComponent(id) + '?autoplay=1" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe>';
+  document.getElementById('playerModal').classList.add('open');
+}
+
+function closePlayer() {
+  document.getElementById('playerModal').classList.remove('open');
+  document.getElementById('modalFrame').innerHTML = '';
+}
+document.getElementById('modalClose').onclick = closePlayer;
+document.getElementById('playerModal').onclick = e => { if (e.target.id === 'playerModal') closePlayer(); };
+document.addEventListener('keydown', e => { if (e.key === 'Escape') closePlayer(); });
+
+function renderVideos() {
+  const rootEl = document.getElementById('videoRoot');
+  const q = query.trim().toLowerCase();
+  const html = [];
+  VIDEO_GROUPS.forEach(g => {
+    if (activeGroup !== 'all' && g.id !== activeGroup) return;
+    const matched = g.videos.filter(v => !q || (v.titleFa + ' ' + v.titleEn + ' ' + v.descFa + ' ' + v.author + ' ' + g.titleFa + ' ' + g.titleEn).toLowerCase().includes(q));
+    if (!matched.length) return;
+    html.push('<section class="group"><div class="group-head"><h2>' + esc(g.titleFa) + '</h2><small dir="ltr">' + esc(g.titleEn) + '</small></div><div class="grid">');
+    matched.forEach(v => {
+      if (v.type === 'youtube' && v.id) {
+        const thumb = 'https://i.ytimg.com/vi/' + encodeURIComponent(v.id) + '/hqdefault.jpg';
+        html.push(
+          '<article class="vcard">' +
+            '<div class="thumb-wrap" data-yt="' + esc(v.id) + '" data-title="' + esc(v.titleFa || v.titleEn) + '" data-url="' + esc(v.url) + '">' +
+              '<img loading="lazy" src="' + thumb + '" alt="' + esc(v.titleFa || v.titleEn) + '">' +
+              '<div class="play-badge"><span>▶</span></div>' +
+            '</div>' +
+            '<div class="vbody">' +
+              '<div class="vtitle">' + esc(v.titleFa || v.titleEn) + '</div>' +
+              (v.titleEn && v.titleEn !== v.titleFa ? '<div class="vtitle-en">' + esc(v.titleEn) + '</div>' : '') +
+              (v.descFa ? '<div class="vdesc">' + esc(v.descFa) + '</div>' : '') +
+              '<div class="vfoot"><span>' + esc(v.author || 'YouTube') + '</span><a class="vlink" href="' + esc(v.url) + '" target="_blank" rel="noopener noreferrer">مشاهده در یوتیوب ↗</a></div>' +
+            '</div>' +
+          '</article>'
+        );
+      } else {
+        html.push(
+          '<article class="vcard">' +
+            '<a class="tg-banner" href="' + esc(v.url) + '" target="_blank" rel="noopener noreferrer">' +
+              '<span class="tg-ico">✈️</span><strong>' + esc(v.titleFa) + '</strong><small dir="ltr">' + esc(v.url.replace(/^https?:\/\//, '')) + '</small>' +
+            '</a>' +
+            '<div class="vbody">' +
+              '<div class="vtitle">' + esc(v.titleFa) + '</div>' +
+              '<div class="vdesc">' + esc(v.descFa || 'ویدیوی آموزشی در کانال تلگرام') + '</div>' +
+              '<div class="vfoot"><span>' + esc(v.author || '@semums_med59jozve') + '</span><a class="vlink" href="' + esc(v.url) + '" target="_blank" rel="noopener noreferrer">مشاهده در تلگرام ↗</a></div>' +
+            '</div>' +
+          '</article>'
+        );
+      }
+    });
+    html.push('</div></section>');
+  });
+  rootEl.innerHTML = html.length ? html.join('') : '<p style="text-align:center;color:var(--muted);padding:2rem">ویدیویی با این عبارت پیدا نشد.</p>';
+  rootEl.querySelectorAll('.thumb-wrap').forEach(el => {
+    el.onclick = () => openPlayer(el.dataset.yt, el.dataset.title, el.dataset.url);
+  });
+}
+
+document.getElementById('searchInput').oninput = e => { query = e.target.value; renderVideos(); };
+renderFilters();
+renderVideos();
+</script>
+</body>
+</html>

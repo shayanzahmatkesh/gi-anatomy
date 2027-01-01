@@ -1756,6 +1756,8 @@
     }
     const pdfCard = $('#qnavPdfCard');
     const pdfHref = modulePdfHref(mod);
+    const hdrPdf = document.getElementById('chapterPdfLink');
+    if (hdrPdf && pdfHref) hdrPdf.setAttribute('href', pdfHref);
     if (pdfCard) {
       if (pdfHref) {
         pdfCard.setAttribute('href', pdfHref);
